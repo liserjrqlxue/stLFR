@@ -1,10 +1,10 @@
 module gitlab.genomics.cn/rhrd/stLFR
 
-go 1.24
+go 1.25
 
 require (
 	github.com/klauspost/pgzip v1.2.5
 	github.com/liserjrqlxue/goUtil v0.0.45
 )
 
-require github.com/klauspost/compress v1.18.7 // indirect
+require github.com/klauspost/compress v1.20.2 // indirect
